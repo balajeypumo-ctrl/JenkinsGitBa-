@@ -11,7 +11,7 @@ pipeline {
 
         stage('Run Code') {
             steps {
-                bat '"C:\Users\PumoAWS\Desktop\Jenkins\Bala.py"'
+                bat '"C:\Users\PumoAWS\Desktop\Jenkins\Bala.py'
             }
         }
 
