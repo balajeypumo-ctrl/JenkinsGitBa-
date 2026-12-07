@@ -5,13 +5,13 @@ pipeline {
 
         stage('Clone Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/kabil164/jenkins-demo.git'
+                git branch: 'main', url: ''
             }
         }
 
         stage('Run Code') {
             steps {
-                bat '"C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" hello.py'
+                bat '"C:\Users\PumoAWS\Desktop\Jenkins\index'
             }
         }
 
