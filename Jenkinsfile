@@ -11,7 +11,7 @@ pipeline {
 
         stage('Run Code') {
             steps {
-                bat '"C:\Users\PumoAWS\Desktop\Jenkins\index.html'
+                bat "C:\Users\PumoAWS\Desktop\Jenkins\index.html"
             }
         }
 
